@@ -1,3 +1,5 @@
+![LatentLight](docs/latent_light_dark_header.png)
+
 # LatentLight
 
 See what your inference engine is doing — in color.
